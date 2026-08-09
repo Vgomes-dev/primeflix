@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/primeflix/static/css/main.40350d75.css",
+    "main.js": "/primeflix/static/js/main.ac926790.js",
+    "index.html": "/primeflix/index.html",
+    "main.40350d75.css.map": "/primeflix/static/css/main.40350d75.css.map",
+    "main.ac926790.js.map": "/primeflix/static/js/main.ac926790.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.40350d75.css",
+    "static/js/main.ac926790.js"
+  ]
+}
